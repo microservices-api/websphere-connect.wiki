@@ -1,5 +1,5 @@
 * Introductory blog
-    *     <https://developer.ibm.com/wasdev/blog/2016/02/17/exposing-liberty-rest-apis-swagger/>
+    * https://developer.ibm.com/wasdev/blog/2016/02/17/exposing-liberty-rest-apis-swagger
 * Core API discovery and integration with Bluemix and API Connect blog
     * https://developer.ibm.com/wasdev/blog/2016/04/13/deploying-swagger-enabled-endpoints-websphere-liberty-bluemix-api-connect/
 * WDT support blog
