@@ -19,9 +19,11 @@
     * http://ibm.co/296mi0c
     * http://ibm.co/29387Fv
 * Live Bluemix application demo
-    * http://ibm.biz/wlp-api  (dev / dev)
+    * http://ibm.biz/restapi
 * API Discovery using WAS-as-a-Service in Bluemix video
     * https://www.youtube.com/watch?v=hxMGtBcmkzY
+* Maven swagger processor
+    * https://github.com/WASdev/tool.swagger.docgen
 
 
 
